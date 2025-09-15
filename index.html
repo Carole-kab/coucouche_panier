@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <script src="popup.js" defer></script>
+    <script src="script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Coral+Pixels&family=Indie+Flower&family=Jersey+10&display=swap" rel="stylesheet">
+    <title>🧺Coucouche panier🧺</title>
+</head>
+
+<body>
+    <header>
+        <img src="couche_panier.png" alt="couche dans un panier en pixel art">
+        <h1>Coucouche panier</h1>
+        <img src="couche_panier.png" alt="couche dans un panier en pixel art">
+    </header>
+
+
+
+    <main>
+        
+        
+<div id="popup" class="popup">
+  <div class="popup-content">
+    <p><span>Bienvenue sur Coucouche Panier !</span></p>
+    <p>Cet outil va vous aider pour la commande des protections pour les patients.</p>
+    <p>Il faut rentrer le nombre de patients porteurs de protections en fonction des tailles et ça vous donne le nombre de paquets à commander.</p>
+    <p>C'est calculé sur la base de 5 protections par jour et par patient.</p>
+    <p>Le résultat est donné pour une commande de 7 jours.</p>
+    <p>Pensez à ajouter du stock s'il y a des cas particuliers 😉</p>
+    <button id="close-popup">J'ai compris</button>
+  </div>
+</div>
+
+<div id="popup-command" class="popup hidden">
+  <div class="popup-content">
+    <p id="command-msg"></p>
+    <button id="close-command">Modifier</button>
+  </div>
+</div>
+
+        <div class="background">
+        </div>
+        
+        <div class="text">
+            <p>Nombre de patient avec des <span>flex S</span></p>
+            <input type="number" id="flexS">
+        </div>
+        <div class="text">
+            <p>Nombre de patient avec des <span>flex M</span></p>
+            <input type="number" id="flexM">
+        </div>
+        <div class="text">
+            <p>Nombre de patient avec des <span>flex L</span></p>
+            <input type="number" id="flexL">
+        </div>
+        <div class="text">
+            <p>Nombre de patient avec des <span>flex XL</span></p>
+            <input type="number" id="flexXL">
+        </div>
+        <div class="text">
+            <p>Nombre de patient avec des <span>pants S</span></p>
+            <input type="number" id="pantsS">
+        </div>
+        <div class="text">
+            <p>Nombre de patient avec des <span>pants M</span></p>
+            <input type="number" id="pantsM">
+        </div>
+        <div class="text">
+            <p>Nombre de patient avec des <span>pants L</span></p>
+            <input type="number" id="pantsL">
+        </div>
+        <div class="btn">
+        <button id="btn">Valider</button>
+        </div>
+
+        
+    </main>
+    
+    <footer>
+        <p>© Coucouche Panier 2025 - Fait avec ❤️ pour mes supers collègues 😚</p>
+        <!--
+            © 2025 Coucouche Panier - Tous droits réservés.
+            Ce code et ce design sont la propriété intellectuelle de Carole. Contact : carole.bourdet31@gmail.com.
+            Toute reproduction ou utilisation sans autorisation est interdite.
+        -->
+    </footer>
+</body>
+</html>
